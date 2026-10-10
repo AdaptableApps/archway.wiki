@@ -43,6 +43,21 @@ Open a product to see its own sections:
 
 ---
 
+## Help for your customers
+
+Give the product a **Help Url** - its documentation or wiki. Your customers then get a **?** button on their
+subscription to it, which opens that page in a new tab. Leave it empty and there is no button.
+
+---
+
+## Identifiers for your own software
+
+If your software checks subscriptions through the
+[API](https://github.com/AdaptableApps/archway/wiki/API-Integration), it needs the product's and the plan's
+identifiers. Open the product, or the plan, and choose **Copy Identifier** from the **⋮** menu at the top right.
+
+---
+
 ## Getting help
 
 See [Getting help](https://github.com/AdaptableApps/archway/wiki/Getting-Started#getting-help) in the Getting

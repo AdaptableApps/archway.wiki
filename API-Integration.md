@@ -49,10 +49,10 @@ plan and, when the plan is sold per device, that device.
 | Value | What it is | Where to find it |
 |---|---|---|
 | **Tenancy subdomain** | Your tenancy's subdomain - the first part of your Archway address. For `https://yourcompany.live.us.app.archwayportal.com` it is `yourcompany`. | Your Archway address, or the tenancy's details in Tenant Center. |
-| **Customer account secret key** | The secret key of the customer account that owns the subscription. | Open the customer account and choose **Copy Key** from the menu at the top right. |
-| **Subscription secret key** | The secret key of the subscription itself. | Open the subscription (for example from **My Subscriptions**) and choose **Copy Key** from the menu at the top right. |
-| **Product identifier** | The identifier of your product - the same for every customer. | Open the product in Archway and copy its identifier from the menu at the top right. |
-| **Product plan identifier** | The identifier of the plan the subscription is for - the same for every customer on that plan. | Open the product plan in Archway and copy its identifier from the menu at the top right. |
+| **Customer account secret key** | The secret key of the customer account that owns the subscription. | Open the customer account and choose **Copy Key** at the top left - or use **Copy Keys** on the subscription, which copies both keys. |
+| **Subscription secret key** | The secret key of the subscription itself. | Open the subscription (for example from **My Subscriptions**) and choose **Copy Keys** at the top left. It copies the subscription's key and its customer account's key together, each with a label. |
+| **Product identifier** | The identifier of your product - the same for every customer. | Open the product in Archway and choose **Copy Identifier** from the **⋮** menu at the top right. |
+| **Product plan identifier** | The identifier of the plan the subscription is for - the same for every customer on that plan. | Open the product plan in Archway and choose **Copy Identifier** from the **⋮** menu at the top right. |
 | **Device identifier** | A value your software creates that stays the same on one device and differs between devices. | Your own code - see [Devices](#devices). |
 
 Both pages also offer **Regenerate Key**, which replaces the key with a new one. The old key stops working

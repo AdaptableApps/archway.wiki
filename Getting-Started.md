@@ -188,9 +188,9 @@ need to have signed up already. They get administrator access to the tenancy; ow
 If your product is software, it can check for itself whether a customer's subscription is active - when they sign
 in, when it starts, or a few times a day.
 
-Every **customer account** and every **subscription** in Archway has a **secret key**. Your customer can copy them
-with **Copy Key** in the menu at the top right of their customer account and of the subscription, and enter them
-into your software. See the **[API integration guide](https://github.com/AdaptableApps/archway/wiki/API-Integration)** for the details, with examples in
+Every **customer account** and every **subscription** in Archway has a **secret key**. Your customer can copy both
+at once with **Copy Keys** at the top left of the subscription (or the account's alone with **Copy Key** on their
+customer account), and enter them into your software. See the **[API integration guide](https://github.com/AdaptableApps/archway/wiki/API-Integration)** for the details, with examples in
 many programming languages and for no-code tools such as Zapier.
 
 ---
@@ -199,8 +199,11 @@ many programming languages and for no-code tools such as Zapier.
 
 - **Finding things in long lists.** Sections that can hold many rows - subscriptions, products, customers - have a
   **search button beside the expander arrow**. Type a few letters and press **Enter**; clearing the box brings the
-  full list back. A section shows the **100 most recent** entries, newest first, so on a long list search is the
-  way to reach older ones.
+  full list back. A section shows up to **100** entries, so on a long list search is the way to reach the rest.
+- **Lists keep the order you set.** Rows that have an order of their own - a product's plans, prices and features -
+  are listed in that order, not the order they were added in.
+- **Help.** Where a screen has a help page, a **?** button at the top right opens it in a new tab. On a subscription
+  it opens the help for that subscription's product.
 - **Cancelling takes up to an hour to take effect.** A subscription shows as cancelled straight away, but what it
   paid for can keep working for up to an hour.
 - **Error messages are deliberately brief.** If something goes wrong you will usually see *"Something went wrong.

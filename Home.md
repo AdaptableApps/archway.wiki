@@ -30,6 +30,8 @@ own systems, for example so your software can check whether a customer's subscri
 
 [Product features and the new store](https://github.com/AdaptableApps/archway/wiki/Change-Log-2026-09-12)
 
+[Help, keys and plans](https://github.com/AdaptableApps/archway/wiki/Change-Log-2026-10-10)
+
 ### Getting in touch
 
 Questions, problems and suggestions are welcome at [support@adaptableapps.net](mailto:support@adaptableapps.net).
