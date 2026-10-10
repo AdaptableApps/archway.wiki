@@ -3,6 +3,9 @@
 
 ## Getting Started
 [Getting started guide](https://github.com/AdaptableApps/archway/wiki/Getting-Started)
+- [Payment providers](https://github.com/AdaptableApps/archway/wiki/Payment-Providers)
+- [Products](https://github.com/AdaptableApps/archway/wiki/Products)
+- [Authentication providers](https://github.com/AdaptableApps/archway/wiki/Authentication-Providers)
 
 ## API Integration
 [API integration](https://github.com/AdaptableApps/archway/wiki/API-Integration)

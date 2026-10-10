@@ -126,35 +126,11 @@ Archway takes payments through **your** Stripe account, so your customers' money
 Everything you set up as an owner lives in **Tenant Center**, reachable from the menu once you are signed in at
 your tenancy's address: your payment provider, your products and your prices.
 
-1. In **Tenant Center**, open your tenancy and add a **Payment Provider**.
-
-2. Choose the **region** it serves. You add the provider **once per region** - if you sell into two regions,
-   that is two entries, each with its own keys. Adding the same provider twice for the same region is refused on
-   purpose.
-
-3. Enter your Stripe keys. There are two sets - **test** keys for trying things out and **live** keys for real
-   payments - and each set has two values:
-
-   | Field in Archway | What to enter | Where to find it in Stripe |
-   |---|---|---|
-   | **Sandbox Payment Provider Account Key** | Your Stripe **account ID** - starts with `acct_` | Dashboard → **Settings** → **Business** → *Account details* |
-   | **Sandbox Payment Provider Private Api Key** | Your **test** secret key - starts with `sk_test_` | Dashboard → **Developers** → **API keys**, with test mode on |
-   | **Live Payment Provider Account Key** | Your Stripe **account ID** - starts with `acct_` | as above |
-   | **Live Payment Provider Private Api Key** | Your **live** secret key - starts with `sk_live_` | Dashboard → **Developers** → **API keys**, with test mode off |
-
-   The keys are hidden on screen once entered, to keep them safe.
-
-4. Leave **Live Mode** switched **off** for now. While it is off, Archway uses your test keys and no real money
-   moves; step 6 is where you switch it on.
-
-   <!-- SCREENSHOT NEEDED: images/getting-started/09-payment-provider.png - the Tenant Payment Provider screen, with the key values blurred. -->
+👉 **[Payment providers](https://github.com/AdaptableApps/archway/wiki/Payment-Providers)** - add your Stripe
+account for each region you sell into, with its test and live keys. Leave **Live Mode** off for now.
 
 > **This step is what opens your store.** Until a payment provider is linked and active for a region, your
-> storefront will not open for visitors in it - there would be no way to take their money. If your store will
-> not open for a signed-out visitor later on, come back here first.
-
-**Treat the secret keys like passwords.** Never send them by email or paste them anywhere other than these fields.
-If you think one has been exposed, roll it in your Stripe dashboard and enter the new one here.
+> storefront will not open for visitors in it.
 
 ---
 
@@ -162,21 +138,8 @@ If you think one has been exposed, roll it in your Stripe dashboard and enter th
 
 Products and prices live in **Tenant Center** too.
 
-1. Create a **product** - name, description and image.
-
-   <!-- SCREENSHOT NEEDED: images/getting-started/10-create-product.png - the Product form filled in with an example product. -->
-
-2. Add a **price** to it: the amount, the currency and how often it recurs.
-
-   <!-- SCREENSHOT NEEDED: images/getting-started/11-create-price.png - the Product Price form filled in. -->
-
-3. **Approve** the price. A price is not offered for sale until it has been approved - so a half-finished price
-   is never visible to a customer.
-
-   <!-- SCREENSHOT NEEDED: images/getting-started/12-approve-price.png - the approval step, or the price showing as approved. -->
-
-4. Open the **Store** at your tenancy's address and check your product and price appear exactly as you intended -
-   especially the amount, the currency and the decimal point.
+👉 **[Products](https://github.com/AdaptableApps/archway/wiki/Products)** - create a product, add a price, approve
+it, and check it in your **Store**.
 
 ---
 
@@ -199,12 +162,9 @@ Before you send customers to your store, buy from it yourself.
 4. Check the subscription appears under that customer's **My Subscriptions**, and the payment appears in your
    Stripe dashboard's **test** data.
 
-5. **Go live.** Sign back in as the owner, open your Payment Provider in **Tenant Center**, make sure the **live**
-   keys are entered, and switch **Live Mode** on. From now on your store takes real payments, paid out to your
-   Stripe account.
-
-> **Tip:** after switching Live Mode on, a single small real purchase - refunded afterwards from your Stripe
-> dashboard - is a good final check that everything is connected.
+5. **Go live.** Sign back in as the owner and switch your payment provider's **Live Mode** on - see
+   **[Go live](https://github.com/AdaptableApps/archway/wiki/Payment-Providers#go-live)**. From now on your store
+   takes real payments, paid out to your Stripe account.
 
 Your store is open. Share your address - `https://yourcompany.live.us.app.archwayportal.com` - with your customers.
 
@@ -214,8 +174,8 @@ Your store is open. Share your address - `https://yourcompany.live.us.app.archwa
 
 ### Let customers sign in with Google, GitHub and others
 
-On your tenancy in **Tenant Center**, the **Authentication Providers** section lists the ways people can sign in
-to your store. Add one to let people sign in with that service instead of a password.
+👉 **[Authentication providers](https://github.com/AdaptableApps/archway/wiki/Authentication-Providers)** - let
+people sign in to your store with another service instead of a password.
 
 ### Add a Tenant Admin
 
