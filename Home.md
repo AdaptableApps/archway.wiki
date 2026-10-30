@@ -11,7 +11,9 @@ Bring your products, set your prices, connect your Stripe account, and your stor
 - **Your customers, your account.** Payments run through *your* Stripe account, not ours.
 - **Self-service subscriptions.** Customers subscribe, view and manage their own subscriptions.
 - **Multi-tenant from the ground up.** One company, many workspaces, many users.
-- **Multi-region.** Serve customers from the region closest to them.
+- **Multi-region selling.** Sell into more than one region, with a payment provider account linked for each region.
+  The application itself runs in a single AWS region (US East, N. Virginia); its static files are delivered
+  through Amazon CloudFront, which caches them at edge locations closer to your customers.
 
 Please see our [website](https://www.adaptableapps.net) for pricing and purchasing.
 

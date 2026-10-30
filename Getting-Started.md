@@ -40,8 +40,8 @@ Allow about **30-45 minutes** for steps 1-6. You can stop after any step and pic
 
 ## Step 1 - Create your account
 
-1. Open the Archway address above. The first thing you are asked for is your **region** - choose the one closest
-   to you.
+1. Open the Archway address above. The first thing you are asked for is your **region** - choose the one your
+   company is based in.
 
    <!-- SCREENSHOT NEEDED: images/getting-started/01-region-select.png - the region selection page, before any account exists. -->
 
