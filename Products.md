@@ -1,4 +1,4 @@
-![Archway](https://adaptableapps.net/images/Archway_Logo_v2_Banner_White_On_Black.svg)
+![Archway](https://archwayportal.com/images/Archway_Logo_v3_Banner_White_On_Black.svg)
 
 # Products
 
@@ -24,7 +24,7 @@ This is part of the [Getting started guide](https://github.com/AdaptableApps/arc
 
    <!-- SCREENSHOT NEEDED: images/getting-started/12-approve-price.png - the approval step, or the price showing as approved. -->
 
-4. Open the **Store** at your tenancy's address and check your product and price appear exactly as you intended -
+4. Open the **Plans and Pricing** page at your tenancy's address and check your product and price appear exactly as you intended -
    especially the amount, the currency and the decimal point.
 
 ---

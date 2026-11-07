@@ -1,4 +1,4 @@
-![Archway](https://adaptableapps.net/images/Archway_Logo_v2_Banner_White_On_Black.svg)
+![Archway](https://archwayportal.com/images/Archway_Logo_v3_Banner_White_On_Black.svg)
 
 # Getting started
 
@@ -46,7 +46,7 @@ Allow about **30-45 minutes** for steps 1-6. You can stop after any step and pic
    <!-- SCREENSHOT NEEDED: images/getting-started/01-region-select.png - the region selection page, before any account exists. -->
 
    > **About the list.** The regions on offer are the ones where our payment provider supports business bank
-   > accounts, because that is what decides where a SaaS company can actually be *paid*. It governs where
+   > accounts, because that is what decides where a company can actually be *paid*. It governs where
    > **your company** can be based - not where your customers can be. They can be anywhere.
    >
    > If your country is not listed, please [get in touch](#getting-help) - more regions are being added.
@@ -63,9 +63,9 @@ Allow about **30-45 minutes** for steps 1-6. You can stop after any step and pic
 
 Your Archway subscription is what lets you open a storefront of your own.
 
-1. Open the **Store**. You will see the products on offer with their plans and prices.
+1. Open the **Plans and Pricing** page. You will see the products on offer with their plans and prices.
 
-   <!-- SCREENSHOT NEEDED: images/getting-started/03-store.png - the Store page showing a product with its Plans & Pricing. -->
+   <!-- SCREENSHOT NEEDED: images/getting-started/03-store.png - the Plans and Pricing page showing a product with its plans and prices. -->
 
 2. Choose an **Archway** plan, add it to your **Cart** and check out. You are handed to Stripe's secure payment
    page to pay.
@@ -139,7 +139,7 @@ account for each region you sell into, with its test and live keys. Leave **Live
 Products and prices live in **Tenant Center** too.
 
 👉 **[Products](https://github.com/AdaptableApps/archway/wiki/Products)** - create a product, add a price, approve
-it, and check it in your **Store**.
+it, and check it on your **Plans and Pricing** page.
 
 ---
 
@@ -215,7 +215,7 @@ many programming languages and for no-code tools such as Zapier.
 
 ## Getting help
 
-Email **[support@adaptableapps.net](mailto:support@adaptableapps.net)**. A couple of sentences is fine.
+Email **[support@archwayportal.com](mailto:support@archwayportal.com)**. A couple of sentences is fine.
 
 **To help us help you quickly, include:**
 

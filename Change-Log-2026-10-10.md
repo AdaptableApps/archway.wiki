@@ -1,4 +1,4 @@
-![Archway](https://adaptableapps.net/images/Archway_Logo_v2_Banner_White_On_Black.svg)
+![Archway](https://archwayportal.com/images/Archway_Logo_v3_Banner_White_On_Black.svg)
 
 # What changed in Archway — help, keys and plans
 

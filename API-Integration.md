@@ -1,4 +1,4 @@
-![Archway](https://adaptableapps.net/images/Archway_Logo_v2_Banner_White_On_Black.svg)
+![Archway](https://archwayportal.com/images/Archway_Logo_v3_Banner_White_On_Black.svg)
 
 # API integration
 
@@ -12,7 +12,7 @@ Typical uses:
 - a no-code automation (Zapier, Make, n8n and similar) branches on whether a customer is subscribed;
 - a plan that is sold for a number of devices only lets that many devices use it.
 
-Questions are welcome at [support@adaptableapps.net](mailto:support@adaptableapps.net).
+Questions are welcome at [support@archwayportal.com](mailto:support@archwayportal.com).
 
 ---
 
