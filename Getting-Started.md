@@ -13,7 +13,7 @@ subscriptions to **your** customers, with the payments going straight into your 
 
 1. [Create your account](#step-1---create-your-account)
 2. [Subscribe to Archway](#step-2---subscribe-to-archway)
-3. [Create your tenancy](#step-3---create-your-tenancy) - your company's own space, with its own address
+3. [Create your Subscription Store](#step-3---create-your-subscription-store) - your company's own space, with its own address
 4. [Connect your Stripe account](#step-4---connect-your-stripe-account)
 5. [Publish your products and prices](#step-5---publish-your-products-and-prices)
 6. [Try your store as a customer, then go live](#step-6---try-your-store-as-a-customer-then-go-live)
@@ -79,17 +79,16 @@ Your Archway subscription is what lets you open a storefront of your own.
 
 ---
 
-## Step 3 - Create your tenancy
+## Step 3 - Create your Subscription Store
 
-A **tenancy** is your company inside Archway. It owns your workspaces, your products and your customers - and it
-gets its own address, which is where your customers will shop.
+A **Subscription Store** is your company inside Archway. It owns your workspaces, your products and your customers - and it gets its own address, which is where your customers will shop.
 
-1. On your **Archway subscription**, choose **Create Tenancy**.
+1. On your **Archway subscription**, choose **Create Subscription Store**.
 
    The button appears on the **Archway** subscription only - if it seems to be missing, check which subscription
    you are looking at.
 
-   <!-- SCREENSHOT NEEDED: images/getting-started/06-create-tenancy-button.png - the Archway subscription and its Create Tenancy button. -->
+   <!-- SCREENSHOT NEEDED: images/getting-started/06-create-subscription-store-button.png - the Archway subscription and its Create Subscription Store button. -->
 
 2. Fill in the details it asks for. One of them is your **subdomain**, and it decides your address:
 
@@ -99,22 +98,22 @@ gets its own address, which is where your customers will shop.
    Choose it carefully - short, lowercase and recognisably yours. It is the address you will give your
    customers, and the name your own software uses to talk to Archway.
 
-   <!-- SCREENSHOT NEEDED: images/getting-started/07-create-tenancy-dialog.png - the input dialog, filled in, with the subdomain field visible. -->
+   <!-- SCREENSHOT NEEDED: images/getting-started/07-create-subscription-store-dialog.png - the input dialog, filled in, with the subdomain field visible. -->
 
-3. Archway creates the tenancy, refreshes the subscription, and gives you a **button to open your new tenancy**.
+3. Archway creates the Subscription Store, refreshes the subscription, and gives you a **button to open your new Subscription Store**.
    Click it - that takes you to your own address, and everything from here happens there.
 
-   <!-- SCREENSHOT NEEDED: images/getting-started/08-open-tenancy.png - the refreshed subscription showing the button that opens the tenancy. -->
+   <!-- SCREENSHOT NEEDED: images/getting-started/08-open-subscription-store.png - the refreshed subscription showing the button that opens the Subscription Store. -->
 
-4. Your new address asks you to **choose a region** first. That is expected - the region is recorded per tenancy,
+4. Your new address asks you to **choose a region** first. That is expected - the region is recorded per Subscription Store,
    because your storefront serves your customers from it.
 
-   > **If you briefly see a "maintenance" message while your tenancy is being created**, that is expected too.
-   > Archway is preparing your tenancy's own database. It clears itself within moments - there is nothing to do
+   > **If you briefly see a "maintenance" message while your Subscription Store is being created**, that is expected too.
+   > Archway is preparing your Subscription Store's own database. It clears itself within moments - there is nothing to do
    > but wait.
 
-5. **Sign in again** at your new address, with the same email address and password. You are the tenancy's
-   **owner**. Your sign-in does not follow you from one address to another - each tenancy is its own storefront,
+5. **Sign in again** at your new address, with the same email address and password. You are the Subscription Store's
+   **owner**. Your sign-in does not follow you from one address to another - each Subscription Store is its own storefront,
    which is exactly how your customers will experience yours.
 
 ---
@@ -123,8 +122,7 @@ gets its own address, which is where your customers will shop.
 
 Archway takes payments through **your** Stripe account, so your customers' money goes straight to you.
 
-Everything you set up as an owner lives in **Tenant Center**, reachable from the menu once you are signed in at
-your tenancy's address: your payment provider, your products and your prices.
+Everything you set up as an owner lives in **Subscription Stores**, reachable from the menu once you are signed in at your Subscription Store's address: your payment provider, your products and your prices.
 
 👉 **[Payment providers](https://github.com/AdaptableApps/archway/wiki/Payment-Providers)** - add your Stripe
 account for each region you sell into, with its test and live keys. Leave **Live Mode** off for now.
@@ -136,7 +134,7 @@ account for each region you sell into, with its test and live keys. Leave **Live
 
 ## Step 5 - Publish your products and prices
 
-Products and prices live in **Tenant Center** too.
+Products and prices live in **Subscription Stores** too.
 
 👉 **[Products](https://github.com/AdaptableApps/archway/wiki/Products)** - create a product, add a price, approve
 it, and check it on your **Plans and Pricing** page.
@@ -179,9 +177,8 @@ people sign in to your store with another service instead of a password.
 
 ### Add a Tenant Admin
 
-The tenancy **owner** - you - can hand day-to-day administration to someone else. On your tenancy in **Tenant
-Center**, choose **Change Admin** and enter the email address the person uses for their Archway account - they
-need to have signed up already. They get administrator access to the tenancy; ownership stays with you.
+The Subscription Store **owner** - you - can hand day-to-day administration to someone else. On your Subscription Store in **Subscription Stores**, choose **Change Admin** and enter the email address the person uses for their Archway account - they
+need to have signed up already. They get administrator access to the Subscription Store; ownership stays with you.
 
 ### Connect your own software
 
