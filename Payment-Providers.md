@@ -3,7 +3,7 @@
 # Payment providers
 
 Archway takes payments through **your own** payment provider account, so your customers' money goes straight to
-you. Your tenancy's **Payment Providers** section is where you connect it.
+you. Your Subscription Store's **Payment Providers** section is where you connect it.
 
 - **Stripe** - most regions. The steps below use Stripe.
 - **Paystack** - for stores in Nigeria, Ghana, Kenya and South Africa. See [Paystack](#paystack) for what is
@@ -16,10 +16,10 @@ and the go-live part of step 6.
 
 ## Add a payment provider
 
-Everything you set up as an owner lives in **Tenant Center**, reachable from the menu once you are signed in at
-your tenancy's address.
+Everything you set up as an owner lives in **Subscription Stores**, reachable from the menu once you are signed in at
+your Subscription Store's address.
 
-1. In **Tenant Center**, open your tenancy and add a **Payment Provider**.
+1. In **Subscription Stores**, open your Subscription Store and add a **Payment Provider**.
 
 2. Choose the **region** it serves. You add the provider **once per region** - if you sell into two regions,
    that is two entries, each with its own keys. Adding the same provider twice for the same region is refused on
@@ -56,7 +56,7 @@ If you think one has been exposed, roll it in your Stripe dashboard and enter th
 Once you have [tried your store as a customer](https://github.com/AdaptableApps/archway/wiki/Getting-Started#step-6---try-your-store-as-a-customer-then-go-live)
 with Live Mode off:
 
-1. Sign in as the owner and open your Payment Provider in **Tenant Center**.
+1. Sign in as the owner and open your Payment Provider in **Subscription Stores**.
 2. Make sure the **live** keys are entered.
 3. Switch **Live Mode** on. From now on your store takes real payments, paid out to your Stripe account.
 
@@ -67,7 +67,7 @@ with Live Mode off:
 
 ## Paystack
 
-You add Paystack the same way as Stripe - once per region, in **Tenant Center** - with these keys instead. Find
+You add Paystack the same way as Stripe - once per region, in **Subscription Stores** - with these keys instead. Find
 them in your Paystack dashboard under **Settings** → **API Keys & Webhooks**:
 
 | Field in Archway | What to enter |
