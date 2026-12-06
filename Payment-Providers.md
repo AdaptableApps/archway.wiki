@@ -2,8 +2,12 @@
 
 # Payment providers
 
-Archway takes payments through **your** Stripe account, so your customers' money goes straight to you. Your
-tenancy's **Payment Providers** section is where you connect it.
+Archway takes payments through **your own** payment provider account, so your customers' money goes straight to
+you. Your tenancy's **Payment Providers** section is where you connect it.
+
+- **Stripe** - most regions. The steps below use Stripe.
+- **Paystack** - for stores in Nigeria, Ghana, Kenya and South Africa. See [Paystack](#paystack) for what is
+  different.
 
 This is part of the [Getting started guide](https://github.com/AdaptableApps/archway/wiki/Getting-Started) - step 4,
 and the go-live part of step 6.
@@ -58,6 +62,59 @@ with Live Mode off:
 
 > **Tip:** after switching Live Mode on, a single small real purchase - refunded afterwards from your Stripe
 > dashboard - is a good final check that everything is connected.
+
+---
+
+## Paystack
+
+You add Paystack the same way as Stripe - once per region, in **Tenant Center** - with these keys instead. Find
+them in your Paystack dashboard under **Settings** → **API Keys & Webhooks**:
+
+| Field in Archway | What to enter |
+|---|---|
+| **Sandbox Payment Provider Account Key** | Your **test** public key - starts with `pk_test_` |
+| **Sandbox Payment Provider Private Api Key** | Your **test** secret key - starts with `sk_test_` |
+| **Live Payment Provider Account Key** | Your **live** public key - starts with `pk_live_` |
+| **Live Payment Provider Private Api Key** | Your **live** secret key - starts with `sk_live_` |
+
+Archway refuses a test key while **Live Mode** is on, and a live key while it is off, so a mix-up cannot take real
+money by accident.
+
+**Currency:** your Paystack account can only charge in its own currency (a South African account charges ZAR). If
+a price is in a currency your account does not support, Archway shows Paystack's message when you try to sell it.
+
+### How Paystack differs for you and your customers
+
+- **Your customers manage their subscriptions in Archway, not Paystack.** Cancelling and changing the card both
+  happen in your store. Paystack's own subscription emails are switched off, because they include a link that would
+  let a customer cancel on Paystack's side without your store knowing. Archway sends its own messages instead.
+- **Each subscription has its own plan in Paystack.** Paystack allows a customer only one active subscription per
+  plan, so Archway creates a plan for every purchase. It is named after the product with a reference in brackets,
+  for example *Photoshop (1 Device) (2b3841a2-...)*, and its description is the plan and price variant (for example
+  *Standard (1 Device)*), so you can still group your sales.
+- **Changing the card costs the customer nothing.** Paystack saves a new card by charging 1.00 in your currency,
+  which Archway refunds straight away. Your customer may see the charge and its refund on their statement. Behind
+  the scenes the old Paystack subscription is stopped and a new one starts on the new card, with the same next
+  payment date - so in Paystack you will see a new subscription code for that customer.
+
+### Reading your Paystack dashboard
+
+Paystack shows a subscription's status as a **coloured dot only** - there is no text in the list or on the plan
+page. Hover over the dot for a tooltip, or open the subscription to see the status in words.
+
+| Dot | Status | What it means |
+|---|---|---|
+| Green | **Active** | The subscription renews and will be charged on its next payment date. |
+| Orange | **Non-Renewing** | The subscription has been cancelled. It stays usable until the end of the period already paid for, and will **not** be charged again. |
+
+An orange subscription also has **no next charge date** - that is the quickest way to spot one. Plans that show two
+subscriptions for the same customer are usually one cancelled (orange) and one active (green) - for example after a
+card change.
+
+> **Archway is the place to check a subscription's status.** It shows the status in words, for example
+> *Cancelled - ends at the end of the paid period*. Use your Paystack dashboard for payments, refunds and payouts.
+
+**Never include your Paystack secret keys** in a message to us - we will never need them.
 
 ---
 
